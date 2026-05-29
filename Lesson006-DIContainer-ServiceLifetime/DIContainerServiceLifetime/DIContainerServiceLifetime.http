@@ -1,0 +1,6 @@
+@DIContainerServiceLifetime_HostAddress = http://localhost:5075
+
+GET {{DIContainerServiceLifetime_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
