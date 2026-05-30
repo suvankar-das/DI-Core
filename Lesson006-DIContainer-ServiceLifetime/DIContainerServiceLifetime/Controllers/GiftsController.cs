@@ -27,13 +27,17 @@ public class GiftsController : ControllerBase
     public IActionResult AddGift([FromBody] GiftModel gift)
     {
         var result = _giftService1.AddGift(gift);
-        return Ok(result);
+        // same instance to fetch all gifts
+        var gifts = _giftService1.GetGifts();
+        return Ok(gifts);
     }
     
     [HttpPost("add-gift-2")]
     public IActionResult AddGift2([FromBody] GiftModel gift)
     {
-        var result = _giftService2.AddGift(gift);
-        return Ok(result);
+        var result = _giftService1.AddGift(gift);
+        // diff instance to fetch all gifts
+        var gifts = _giftService2.GetGifts();
+        return Ok(gifts);
     }
 }

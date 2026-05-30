@@ -10,7 +10,7 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 // adding swagger ends ==
 
-builder.Services.AddSingleton<IGiftService,GiftService>();
+builder.Services.AddTransient<IGiftService,GiftService>();
 
 var app = builder.Build();
 
