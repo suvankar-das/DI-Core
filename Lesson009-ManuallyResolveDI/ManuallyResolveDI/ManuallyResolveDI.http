@@ -1,0 +1,6 @@
+@ManuallyResolveDI_HostAddress = http://localhost:5033
+
+GET {{ManuallyResolveDI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
