@@ -10,6 +10,9 @@ builder.Services.AddSwaggerGen();
 
 builder.Services.AddSingleton<IGiftService, OnlineGiftService>();
 
+builder.Services.AddSingleton<INotificationService, EmailNotificationService>();
+builder.Services.AddSingleton<INotificationService, PhoneNotificationService>();
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
