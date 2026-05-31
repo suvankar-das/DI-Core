@@ -1,0 +1,6 @@
+@KeyedDIDemo_HostAddress = http://localhost:5285
+
+GET {{KeyedDIDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
