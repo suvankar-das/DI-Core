@@ -1,0 +1,6 @@
+@ConditionalRegistrationServicesDemo_HostAddress = http://localhost:5000
+
+GET {{ConditionalRegistrationServicesDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
